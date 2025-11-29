@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Administration</title>
+
+    <content>
+        
+        <ajouter_produit>
+            <action>actions/add_product.php</action>
+            <method>post</method>
+
+            <field>
+                <label>Nom du produit</label>
+                <name>nom</name>
+                <type>text</type>
+                <required>yes</required>
+            </field>
+
+            <field>
+                <label>Prix</label>
+                <name>prix</name>
+                <type>number</type>
+                <required>yes</required>
+            </field>
+
+            <field>
+                <label>Description</label>
+                <name>description</name>
+                <type>textarea</type>
+                <required>yes</required>
+            </field>
+
+            <field>
+                <label>Image</label>
+                <name>image</name>
+                <type>file</type>
+                <required>yes</required>
+            </field>
+
+            <submit>Ajouter le produit</submit>
+        </ajouter_produit>
+
+        
+        <produits>
+            <xsl:for-each select="content/produits/produit">
+                <produit>
+                    <id><xsl:value-of select="id"/></id>
+                    <nom><xsl:value-of select="nom"/></nom>
+                    <prix><xsl:value-of select="prix"/></prix>
+                    <image><xsl:value-of select="image"/></image>
+                    <description><xsl:value-of select="description"/></description>
+                </produit>
+            </xsl:for-each>
+        </produits>
+
+        
+        <commandes>
+            <xsl:for-each select="content/commandes/commande">
+                <commande>
+                    <id><xsl:value-of select="id"/></id>
+                    <user_id><xsl:value-of select="user_id"/></user_id>
+                    <adresse><xsl:value-of select="adresse"/></adresse>
+                    <statut><xsl:value-of select="statut"/></statut>
+                    <created_at><xsl:value-of select="created_at"/></created_at>
+                </commande>
+            </xsl:for-each>
+        </commandes>
+    </content>
+</page>

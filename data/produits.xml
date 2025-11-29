@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<produits>
+    <produit>
+        <id>1</id>
+        <nom>Robe Brocard</nom>   
+        <description>Robe élégante en brocard Riche , avec broderies dorées. Coupe ajustée et sophistiquée pour les grandes occasions.</description>
+        <prix>35000</prix>
+        <image>assets/image/brocard.jpg</image>
+    </produit>
+
+    <produit>
+        <id>2</id>
+        <nom>Coussin Décoratif "Sérère"</nom>  
+        <description>Coussin alliant tissu Manjak traditionnel et lin naturel. Motifs géométriques indigo et écru pour une touche de caractère chic.</description>
+        <prix>25000</prix>
+        <image>assets/image/coussin.jpg</image>
+    </produit> 
+    
+    <produit>
+        <id>3</id>
+         <nom>Chemise Homme "Baobab"</nom>   
+        <description>Chemise légère en coton bio à la coupe moderne. Motifs discrets inspirés des feuilles de baobab. Confort et élégance estivale.</description>
+        <prix>15000</prix>
+        <image>assets/image/baobab.jpg</image>
+    </produit>
+
+    <produit>
+        <id>4</id>
+        <nom>Panier Tressé "Gorée"</nom>  
+        <description>Panier robuste tressé main en roseaux et fil de pêche recyclé, avec couvercle en cuir. Objet artisanal unique et raffiné.</description>
+        <prix>20000</prix>
+        <image>assets/image/panier.jpg</image>
+    </produit>
+
+         <produit>
+            <id>5</id>
+            <nom>Collier Pendentif "Yarah"</nom>
+            <description>Collier minimaliste en argent massif 925, avec pendentif rond martelé main. Bijou intemporel et discret.</description>
+            <prix>10000</prix>
+            <image>assets/image/yarah.jpg</image>
+        </produit>
+
+         <produit>
+            <id>6</id>
+            <nom>Set de Table "Sabar"</nom>
+            <description>Set de table rond en raphia naturel et perles de verre cousues main. Couleurs chaudes et design artisanal pour une table chic.</description>
+            <prix>17000</prix>
+            <image>assets/image/couvercle.jpg</image>
+        </produit>
+    
+</produits>

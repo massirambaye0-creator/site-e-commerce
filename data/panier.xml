@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Panier</title>
+
+    
+    <session>1</session>
+
+    <content>
+        <texte>Voici les articles actuellement dans votre panier :</texte>
+
+        <articles>
+            
+            <article>
+                <id>1</id>
+                <nom>Robe Brocard</nom>
+                <prix>35000</prix>
+                <quantite>2</quantite>
+                <image>assets/image/brocard.jpg</image>
+            </article>
+            
+        </articles>
+
+        <total>70000</total>
+    </content>
+</page>

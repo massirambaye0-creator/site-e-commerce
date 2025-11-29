@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Inscription</title>
+
+    <form>
+        <action>actions/register.php</action>
+        <method>post</method>
+
+        <field>
+            <label>Nom</label>
+            <name>nom</name>
+            <type>text</type>
+            <required>yes</required>
+        </field>
+
+        <field>
+            <label>Email</label>
+            <name>email</name>
+            <type>email</type>
+            <required>yes</required>
+        </field>
+
+        <field>
+            <label>Mot de passe</label>
+            <name>password</name>
+            <type>password</type>
+            <required>yes</required>
+        </field>
+
+        <field>
+            <label>Confirmer mot de passe</label>
+            <name>password_confirm</name>
+            <type>password</type>
+            <required>yes</required>
+        </field>
+
+        <submit>S'inscrire</submit>
+   </form>
+</page>

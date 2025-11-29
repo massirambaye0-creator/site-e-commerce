@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Contact</title>
+
+    <content>
+        <texte>Vous pouvez nous envoyer un message via le formulaire ci-dessous :</texte>
+
+        <form>
+            <action>actions/contact.php</action>
+            <method>post</method>
+
+            <field>
+                <label>Nom</label>
+                <name>nom</name>
+                <type>text</type>
+                <required>yes</required>
+            </field>
+
+            <field>
+                <label>Email</label>
+                <name>email</name>
+                <type>email</type>
+                <required>yes</required>
+            </field>
+
+            <field>
+                <label>Message</label>
+                <name>message</name>
+                <type>textarea</type>
+                <required>yes</required>
+            </field>
+
+            <submit>Envoyer</submit>
+        </form>
+
+        <coordonnees>
+            <telephone>+221 78 140 56 37/33 820 66 75</telephone>
+            <email>contact@terangachic.com</email>
+            <adresse>Rue des artisans, Dakar, Sénégal</adresse>
+        </coordonnees>
+    </content>
+</page>

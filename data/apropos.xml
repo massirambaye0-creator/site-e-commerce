@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>À propos</title>
+
+    <session>0</session>
+
+    <content>
+        <texte>
+            Le nom "Teranga Chic" suggère un mélange d'élégance et d'authenticité culturelle sénégalaise. Le terme "Teranga" est un mot wolof fondamental au Sénégal, signifiant un sens profond de l'hospitalité et du partage. Appliqué à la mode, "Teranga Chic" évoque: une inspiration culturelle, un style raffiné, une origine sénégalaise
+        </texte>
+
+        <valeurs>
+            <valeur>
+                <titre>Hospitalité et générosité</titre>
+                <description>La valeur centrale de la Teranga se traduit par une approche accueillante et chaleureuse, impliquant le partage et la générosité. Pour une marque, cela peut signifier une expérience client exceptionnelle et inclusive.</description>
+            </valeur>
+            <valeur>
+                <titre>Authenticité culturelle</titre>
+                <description>"Teranga Chic" met probablement l'accent sur l'héritage sénégalais, en utilisant des éléments de design, des tissus ou des techniques artisanales locales, pour offrir des produits qui racontent une histoire et célèbrent l'identité africaine.</description>
+            </valeur>
+            <valeur>
+                <titre>Responsabilité communautaire</titre>
+                <description> L'esprit de Teranga englobe également une forme de solidarité et d'entraide au sein de la communauté. Dans le cadre d'une entreprise, cela peut se manifester par un engagement envers la production locale, le commerce équitable ou le soutien aux artisans sénégalais. </description>
+            </valeur>
+        </valeurs>
+    </content>
+</page>

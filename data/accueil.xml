@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Bienvenue sur Teranga Chic</title>
+
+    <presentation>
+        <h1>Teranga Chic - Votre boutique en ligne sénégalise entrez et laissez-vous inspirer</h1>
+        <texte>
+           Ici, chaque fil raconte une histoire, chaque motif célèbre un héritage. Nous avons capturé l'essence vibrante de la culture sénégalaise et l'avons tissée dans des collections de mode et de décoration d'intérieur résolument modernes et élégantes. Plus qu'une marque, Teranga Chic est une invitation au voyage, un pont entre la tradition authentique et le design contemporain.
+           Découvrez des pièces uniques conçues avec passion, qui apportent une touche de soleil, de caractère et de raffinement dans votre quotidien.
+        </texte>
+    </presentation>
+
+    <produits_vedettes>
+        <produit>
+            <nom>Robe Brocard</nom>
+            <image>assets/image/brocard.jpg</image>
+            <prix>35000</prix>
+        </produit>
+
+        <produit>
+            <nom>Coussin Décoratif "Sérère"</nom>
+            <image>assets/image/coussin.jpg</image>
+            <prix>25000</prix>
+        </produit>
+
+        <produit>
+            <nom>Chemise Homme "Baobab"</nom>
+            <image>assets/image/baobab.jpg</image>
+            <prix>15000</prix>
+        </produit>
+
+         <produit>
+            <nom>Panier Tressé "Gorée"</nom>
+            <image>assets/image/panier.jpg</image>
+            <prix>20000</prix>
+        </produit>
+
+         <produit>
+            <nom>Collier Pendentif "Yarah"</nom>
+            <image>assets/image/yarah.jpg</image>
+            <prix>10000</prix>
+        </produit>
+
+         <produit>
+            <nom>Set de Table "Sabar"</nom>
+            <image>assets/image/couvercle.jpg</image>
+            <prix>17000</prix>
+        </produit>
+    </produits_vedettes>
+</page>

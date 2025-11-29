@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+    <title>Page non trouvée</title>
+    <content>
+        <message>Oups ! La page que vous recherchez n'existe pas.</message>
+        <link>
+            <url>index.php?page=accueil</url>
+            <texte>Retour à l'accueil</texte>
+        </link>
+    </content>
+</page>
